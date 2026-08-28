@@ -19,7 +19,9 @@ This package depends on a utility class, `PlayerLoopUtils`, that is not included
 
 ### Installation
 
-1. Download the package or include it via the Unity Package Manager.
+1. Install dependencies: ["com.psigenvision.utilities.native"](https://github.com/kokogamedev/Unity-Native-Scripting-Utilities.git) 
+   - **Note:** If installing a version of native utilities at or above 0.9.11, the package ["com.psigenvision.utilities.core"](https://github.com/kokogamedev/Unity-Core-Scripting-Utilities.git) must also be installed due to native utilities now having core utilities as a dependency.
+2. Download the package or include it via the Unity Package Manager.
 2. Ensure the package is located at `Packages/Player Loop Timers` in your Unity project.
 3. The system automatically initializes after assemblies are loaded at runtime.
 4. If you do not have access to PsigenVision.Utilities.LowLevel.PlayerLoopUtils, then locate the text file in the References folder, and create a .cs file from it. 

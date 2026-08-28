@@ -85,5 +85,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ---
 
+## [0.1.8] - 2026-08-28
 
-git remote add origin https://github.com/kokogamedev/Unity-Native-Scripting-Utilities.git
+### **Documentation Change After Extraction of Core Utilities package from Native Utilities package**
+- Documented that, when installing a version of native utilities at or above 0.9.11, the package ["com.psigenvision.utilities.core"](https://github.com/kokogamedev/Unity-Core-Scripting-Utilities.git) must also be installed due to native utilities now having core utilities as a dependency.
+
+----
