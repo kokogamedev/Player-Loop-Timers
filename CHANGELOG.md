@@ -91,3 +91,15 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Documented that, when installing a version of native utilities at or above 0.9.11, the package ["com.psigenvision.utilities.core"](https://github.com/kokogamedev/Unity-Core-Scripting-Utilities.git) must also be installed due to native utilities now having core utilities as a dependency.
 
 ----
+
+## [0.1.9] - 2026-12-08
+
+### Fixed
+- Build failure caused by PlayModeStateChange being referenced in runtime code.
+- TimerBootStrapper now correctly isolates Editor-only playmode cleanup logic.
+
+### Notes
+PlayModeStateChange and EditorApplication.playModeStateChanged are Editor-only APIs.
+Cleanup of injected player loop systems is only required inside the Unity Editor.
+
+---

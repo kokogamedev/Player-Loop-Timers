@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections;
-using System.Collections.Generic;
-using System.Linq;
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.LowLevel;
 using PsigenVision.Utilities.LowLevel;
 using UnityEditor;
@@ -56,7 +52,6 @@ namespace PsigenVision.PlayerLoopTimers
 			EditorApplication.playModeStateChanged -= OnPlayModeState;
 			//Subscribe our cleanup method to the playModeStateChanged event
 			EditorApplication.playModeStateChanged += OnPlayModeState;
-#endif
 
 			static void OnPlayModeState(PlayModeStateChange state)
 			{
@@ -74,6 +69,7 @@ namespace PsigenVision.PlayerLoopTimers
 					TimerManager.Clear();
 				}
 			}
+#endif
 		}
 		
 		//Methods required to define and insert the timer manager system into the player loop
